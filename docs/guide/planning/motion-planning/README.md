@@ -207,3 +207,5 @@
 - [teb_local_planner（基于 Timed-Elastic-Ban…）](/guide/planning/motion-planning/teb_local_planner/README)
 
 - [fiss_planner（[RA-L 2022] FISS: 一种…）](/guide/planning/motion-planning/fiss_planner/README)
+
+- [far_planner（快速可尝试路线规划器：已知与未知环境导航）](/guide/planning/motion-planning/far_planner/README)

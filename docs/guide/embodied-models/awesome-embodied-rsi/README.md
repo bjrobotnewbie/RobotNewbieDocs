@@ -7,7 +7,7 @@ Embodied 递归自我改进（Embodied RSI）研究、系统、基准及行业�
 ## 项目链接
 
 - GitHub: <https://github.com/cocacola-lab/awesome-embodied-rsi>
-
+- [SenseNova-RoboRSI（构建、评估及递归改进具身智能的统一框架。…）](/guide/embodied-models/awesome-embodied-rsi/SenseNova-RoboRSI/README)
 ## 项目介绍
 本项目是一个经过人工审核的精选列表，聚焦具身递归自我改进（Embodied RSI）领域，收录相关学术研究、系统实现、基准测试与行业动态，目标是推动“机器人自主改进机器人”的实现，搭建面向可通过交互经验持续自我进化的具身智能体的资源地图。
 

@@ -50,3 +50,4 @@
 - [lidar_obstacle_detector（基于 ROS 1/ROS 2 的实时 3…）](/guide/perception/3d-vision/lidar_obstacle_detector/README)
 - [segment-lidar（Meta AI 提供的 Python 包…）](/guide/perception/3d-vision/segment-lidar/README)
 - [OverlapTransformer（[RAL 与 ESI 高被引论文 🏆] …）](/guide/perception/3d-vision/OverlapTransformer/README)
+- [LIDARLearn（LIDARLearn: 一种统一的深度学…）](/guide/perception/3d-vision/LIDARLearn/README)

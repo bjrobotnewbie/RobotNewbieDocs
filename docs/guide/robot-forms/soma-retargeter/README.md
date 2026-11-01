@@ -7,7 +7,7 @@
 ## 项目链接
 
 - GitHub: <https://github.com/NVIDIA/soma-retargeter>
-
+- [RIMKit（机器人智能实验室运动套件：面向人类到人形…）](/guide/robot-forms/soma-retargeter/RIMKit/README)
 ## 项目介绍
 SOMA Retargeter是一款由NVIDIA开发的BVH到仿人机器人运动重定向库，基于Newton和NVIDIA Warp构建。它可以将SOMA骨骼BVH格式的人类运动数据转换为仿人机器人可用的关节动画，最终输出可用于机器人控制、仿真工具的CSV文件。
 

@@ -8,7 +8,7 @@ Gazebo Sim 是 Gazebo 项目的现代开源机器人模拟器，提供高保真�
 
 - GitHub: <https://github.com/gazebosim/gz-sim>
 - 项目主页: https://gazebosim.org
-
+- [rbot（ROS 2 Jazzy 与 Gazebo…）](/guide/simulation/gz-sim/rbot/README)
 ## 项目概述
 
 Gazebo Sim 继承自 Gazebo Classic，多年来一直是机器人仿真生态的重要基础设施。它提供物理仿真、图形渲染、传感器模拟、图形界面、插件系统、异步消息传递和服务接口，使用户可以构建移动机器人、机械臂、无人机、自动驾驶和多机器人系统的仿真场景。

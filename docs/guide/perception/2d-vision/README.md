@@ -27,3 +27,4 @@
 - [OptiGeo（[CORL2026] 论文官方实现：《O…）](/guide/perception/2d-vision/OptiGeo/README)
 - [OneStreamer（OneStreamer: 统一流式视频交…）](/guide/perception/2d-vision/OneStreamer/README)
 - [DeCLIP（[CVPR 2025 / IEEE TP…）](/guide/perception/2d-vision/DeCLIP/README)
+- [Rein（[CVPR 2024] 官方实现：<St…）](/guide/perception/2d-vision/Rein/README)

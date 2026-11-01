@@ -216,3 +216,6 @@ GigaBrain-0: 国内首个利用世界模型生成数据实现真机泛化的视�
 - [GroundingPI（面向物理智能的 4B 级基础模型。统一了…）](/guide/embodied-models/vla/GroundingPI/README)
 - [vla-corrector（[NeurIPS 2026] VLA-C…）](/guide/embodied-models/vla/vla-corrector/README)
 - [AlphaBrain（综合体智能模型工具集）](/guide/embodied-models/vla/AlphaBrain/README)
+- [openlambda（λ_0: 用于人形机器人局部操作的人体自…）](/guide/embodied-models/vla/openlambda/README)
+- [SAFE（这是 "SAFE：视觉 - 语言 - 动…）](/guide/embodied-models/vla/SAFE/README)
+- [SimpleMemVLA（原生视频内存用于视觉 - 语言 - 动作…）](/guide/embodied-models/vla/SimpleMemVLA/README)

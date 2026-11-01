@@ -16,6 +16,7 @@
 - [products（超核电子产品资料）](/guide/hardware/sensors-actuators/products/README)
 - [YDLidar-SDK（接收 YD LiDAR 数据的驱动程序及…）](/guide/hardware/sensors-actuators/YDLidar-SDK/README)
 - [Payload-SDK（DJI Payload SDK 官方仓库）](/guide/hardware/sensors-actuators/Payload-SDK/README)
+- [apple-lidar-stream（使用 open3d 流式处理 Apple…）](/guide/hardware/sensors-actuators/apple-lidar-stream/README)
 ## 分类说明
 
 | 项目 | 主要内容 | 技能要点 |

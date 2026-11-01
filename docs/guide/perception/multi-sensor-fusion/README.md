@@ -20,3 +20,4 @@
 - [OpenVR-SpaceSync（使用 Follow SLAM HMD 模…）](/guide/perception/multi-sensor-fusion/OpenVR-SpaceSync/README)
 - [youtu-parsing（Youtu-Parsing: 通过高并行…）](/guide/perception/multi-sensor-fusion/youtu-parsing/README)
 - [DeepLiDAR（基于稀疏激光雷达数据和单色图像的室外场景…）](/guide/perception/multi-sensor-fusion/DeepLiDAR/README)
+- [CRLFnet（ROS 仿真中的实时相机 - 雷达 - …）](/guide/perception/multi-sensor-fusion/CRLFnet/README)

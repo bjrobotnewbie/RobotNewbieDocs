@@ -115,3 +115,8 @@
 - [DeepMonkey-Studio（从 Vibe Coding 到 Vibe…）](/guide/world-models/DeepMonkey-Studio/README)
 - [tdmpc2（TD-MPC2：可扩展、鲁棒的连续控制世…）](/guide/world-models/tdmpc2/README)
 - [genedynamics（生成动力学：面向机器人规划、控制与学习。）](/guide/world-models/genedynamics/README)
+- [robotic_world_model（我们的论文仓库：机器人世界模型：用于机器…）](/guide/world-models/robotic_world_model/README)
+- [WorldForge（[CVPR 2026 亮点🎉] Worl…）](/guide/world-models/WorldForge/README)
+- [Looking-Ahead（展望：构建自回归视频生成模型的未来演化）](/guide/world-models/Looking-Ahead/README)
+- [EdenLive（实时生成式渲染，支持任意视觉参考的交互式…）](/guide/world-models/EdenLive/README)
+- [Mira-Scene（Mira-Scene：生成式 3D 场景…）](/guide/world-models/Mira-Scene/README)

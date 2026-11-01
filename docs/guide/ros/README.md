@@ -228,3 +228,5 @@ ROS (Robot Operating System) 是机器人领域最常用的开源操作系统，
 - [aruco_ros（Aruco 增强现实标记检测库的软件包及…）](/guide/ros/aruco_ros/README)
 
 - [velodyne（ROS 对 Velodyne 3D 激光…）](/guide/ros/velodyne/README)
+
+- [HesaiLidar_ROS_2.0](/guide/ros/HesaiLidar_ROS_2.0/README)

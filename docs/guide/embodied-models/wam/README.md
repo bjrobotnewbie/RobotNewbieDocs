@@ -179,3 +179,4 @@ LingBot-VA: Causal video-action world model for generalist robot control, RSS 20
 - [EMERGE-Policy（EMERGE-Policy：机器人思维超…）](/guide/embodied-models/wam/EMERGE-Policy/README)
 - [LAW（官方实现：论文"LAW：统一语言、动作与…）](/guide/embodied-models/wam/LAW/README)
 - [UNITAS（Unitas 官方代码库：一种面向具身操…）](/guide/embodied-models/wam/UNITAS/README)
+- [agentic-wam（官方仓库：代理世界动作模型）](/guide/embodied-models/wam/agentic-wam/README)

@@ -149,3 +149,7 @@
 - [SimpleNav（SimpleNav: 一个简单、统一、可…）](/guide/training/SimpleNav/README)
 
 - [dreamforge（将世界模型想象转化为机器人策略的修正训练…）](/guide/training/dreamforge/README)
+
+- [rl-swarm（完全开源的互联网上创建 RL 训练集群的…）](/guide/training/rl-swarm/README)
+
+- [DRL-robot-navigation-IR-SIM（基于深度强化学习的移动机器人导航：在 I…）](/guide/training/DRL-robot-navigation-IR-SIM/README)

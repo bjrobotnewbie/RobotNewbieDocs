@@ -31,6 +31,7 @@
 - [batear（● 布特耳 — 超低成本的无源无人机声学…）](/guide/hardware/projects/batear/README)
 - [handumi-hw（开源的 UMI 手拟变体，用于在无机器人…）](/guide/hardware/projects/handumi-hw/README)
 - [PiLiDAR（开源低成本 DIY 360°激光雷达扫描…）](/guide/hardware/projects/PiLiDAR/README)
+- [SO-ARM100-101-102-Parallel-Gripper（开源 3D 打印并联 gripper 适…）](/guide/hardware/projects/SO-ARM100-101-102-Parallel-Gripper/README)
 ## 分类说明
 
 | 项目类型 | 项目 | 特点 |

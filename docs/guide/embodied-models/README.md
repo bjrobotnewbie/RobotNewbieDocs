@@ -110,3 +110,5 @@
 - [GameScaling（游戏中的缩放：具身代理在多样化虚拟世界中…）](/guide/embodied-models/GameScaling/README)
 
 - [awesome-robots-icl（“机器人内语境学习：方法与应用”的配套仓…）](/guide/embodied-models/awesome-robots-icl/README)
+
+- [P-BFM（感知行为基础模型用于地形自适应的人形控制…）](/guide/embodied-models/P-BFM/README)

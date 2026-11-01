@@ -174,6 +174,11 @@
 - [HI-SLAM2（HI-SLAM2: 基于高斯分布的几何感…）](/guide/navigation/HI-SLAM2/README)
 - [genz-lio（GenZ-LIO：最先进的鲁棒 LiDA…）](/guide/navigation/genz-lio/README)
 - [frontier_exploration_ros2（面向自主移动机器人的现代 C++ 前沿探…）](/guide/navigation/frontier_exploration_ros2/README)
+- [FAST_LIO（一个计算高效且鲁棒的激光雷达 - 惯性里…）](/guide/navigation/FAST_LIO/README)
+- [fiducials（SLAM  fiducial marke…）](/guide/navigation/fiducials/README)
+- [2DGS-SLAM（2DGS-SLAM：基于 2D 高斯渲染…）](/guide/navigation/2DGS-SLAM/README)
+- [visloc-rs（结构光 (SfM)、多视图立体视觉 (M…）](/guide/navigation/visloc-rs/README)
+- [kornia-slam（基于 kornia-rs 构建的 Rus…）](/guide/navigation/kornia-slam/README)
 ## 与其他分类的区别
 
 | 目录 | 定位 | 主要特点 |

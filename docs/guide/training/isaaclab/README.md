@@ -50,3 +50,5 @@ Isaac Lab 是 NVIDIA 开发的统一模块化机器人学习框架，旨在简�
 * 模仿学习（行为克隆、DAP 等）
 * 遥操作与示教学习
 * 运动规划（RRT、PRM 等）
+
+- [foothold-prediction-model（代码：Watch Your Step：人…）](/guide/training/isaaclab/foothold-prediction-model/README)
