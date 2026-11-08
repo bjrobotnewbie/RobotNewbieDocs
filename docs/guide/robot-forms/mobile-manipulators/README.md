@@ -49,3 +49,5 @@
 - [OpenHomie（开源代码："HOMIE：异构外骨骼驾驶舱…）](/guide/robot-forms/mobile-manipulators/OpenHomie/README)
 
 - [RP1（RP1: 一个开源全栈平台，用于代理型人…）](/guide/robot-forms/mobile-manipulators/RP1/README)
+
+- [ml-halo（HALO: 从仿真中感知的人形运动）](/guide/robot-forms/mobile-manipulators/ml-halo/README)

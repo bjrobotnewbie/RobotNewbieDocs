@@ -219,3 +219,4 @@ GigaBrain-0: 国内首个利用世界模型生成数据实现真机泛化的视�
 - [openlambda（λ_0: 用于人形机器人局部操作的人体自…）](/guide/embodied-models/vla/openlambda/README)
 - [SAFE（这是 "SAFE：视觉 - 语言 - 动…）](/guide/embodied-models/vla/SAFE/README)
 - [SimpleMemVLA（原生视频内存用于视觉 - 语言 - 动作…）](/guide/embodied-models/vla/SimpleMemVLA/README)
+- [Spatial-Forcing（我们提出的串行空间智能机器人基础模型（S…）](/guide/embodied-models/vla/Spatial-Forcing/README)

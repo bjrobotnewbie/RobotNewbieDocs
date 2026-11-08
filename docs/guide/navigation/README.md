@@ -179,6 +179,12 @@
 - [2DGS-SLAM（2DGS-SLAM：基于 2D 高斯渲染…）](/guide/navigation/2DGS-SLAM/README)
 - [visloc-rs（结构光 (SfM)、多视图立体视觉 (M…）](/guide/navigation/visloc-rs/README)
 - [kornia-slam（基于 kornia-rs 构建的 Rus…）](/guide/navigation/kornia-slam/README)
+- [Omni-LIVO（该仓库包含了 Omni-LIVO 的官方…）](/guide/navigation/Omni-LIVO/README)
+- [SKiD-SLAM（SOTA 分布式激光雷达 SLAM @ …）](/guide/navigation/SKiD-SLAM/README)
+- [Manual-Loop-Closure-Tools（离线手动闭环编辑与优化工具，用于激光雷达…）](/guide/navigation/Manual-Loop-Closure-Tools/README)
+- [Pi3MOS-SLAM（基于通用 3D 先验的动态视觉 SLAM…）](/guide/navigation/Pi3MOS-SLAM/README)
+- [SimpleSLAM](/guide/navigation/SimpleSLAM/README)
+- [slam-study-note（生活不易，靓仔叹气（做好笔记））](/guide/navigation/slam-study-note/README)
 ## 与其他分类的区别
 
 | 目录 | 定位 | 主要特点 |

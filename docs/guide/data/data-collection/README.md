@@ -57,3 +57,5 @@
 - [IsaacCapture（机器人遥操作的统一框架）](/guide/data/data-collection/IsaacCapture/README)
 
 - [TWIST2（[arXiv 2025] TWIST2：…）](/guide/data/data-collection/TWIST2/README)
+
+- [TeleoPro（远程操作：像专家一样，任何输入设备，任何…）](/guide/data/data-collection/TeleoPro/README)

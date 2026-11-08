@@ -10,6 +10,7 @@
 - 项目主页: <https://kairunwen.github.io/Awesome-Robot-Use-Agent/>
 - [Awesome-Multimodal-Embodied-Agent（关于多模态具身智能体的调查：计算机使用→…）](/guide/embodied-models/Awesome-Robot-Use-Agent/Awesome-Multimodal-Embodied-Agent/README)
 - [PyRUA-Lean（更少 Token，更优动作：GPT-6 …）](/guide/embodied-models/Awesome-Robot-Use-Agent/PyRUA-Lean/README)
+- [uni-robot-agent（跨环境统一的机器人使用代理框架）](/guide/embodied-models/Awesome-Robot-Use-Agent/uni-robot-agent/README)
 ## 项目介绍
 Awesome-Robot-Use-Agent（简称RUA）是一个精选的机器人使用代理领域资源合集，收录了该领域的论文、研究博客、开源工具、基准测试集以及社区演示案例，还包含基于GPT-6 Astra的演示项目。
 机器人使用代理是一类AI系统，可根据用户指定目标进行推理、规划动作，通过机器人的技能与感知控制接口将机器人作为工具在物理世界执行任务，并能通过观测和执行反馈调整计划、修复失败任务。本项目支持通过其可搜索官网浏览全部资源。

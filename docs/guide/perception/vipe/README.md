@@ -15,3 +15,4 @@ ViPE（Video Pose Engine）是NVIDIA开发的**用于几何3D感知的视频姿�
 4. **生态集成**：支持Depth-Anything 3、Lyra等流水线，可通过PyPI直接安装使用
 
 ViPE为从视频中获取3D几何信息提供了便捷高效的工具，降低了3D感知研究的数据标注门槛。
+- [toyxyz_RGBMocap（基于 ExMR、FlowHMR 和 GV…）](/guide/perception/vipe/toyxyz_RGBMocap/README)

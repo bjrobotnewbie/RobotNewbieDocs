@@ -153,3 +153,7 @@
 - [rl-swarm（完全开源的互联网上创建 RL 训练集群的…）](/guide/training/rl-swarm/README)
 
 - [DRL-robot-navigation-IR-SIM（基于深度强化学习的移动机器人导航：在 I…）](/guide/training/DRL-robot-navigation-IR-SIM/README)
+
+- [NablaMimic（高效人形控制：可微分仿真）](/guide/training/NablaMimic/README)
+
+- [FPO（官方代码："Vision-Languag…）](/guide/training/FPO/README)

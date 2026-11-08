@@ -120,3 +120,5 @@
 - [Looking-Ahead（展望：构建自回归视频生成模型的未来演化）](/guide/world-models/Looking-Ahead/README)
 - [EdenLive（实时生成式渲染，支持任意视觉参考的交互式…）](/guide/world-models/EdenLive/README)
 - [Mira-Scene（Mira-Scene：生成式 3D 场景…）](/guide/world-models/Mira-Scene/README)
+- [lightly（一个用于图像自监督学习和潜在世界模型的P…）](/guide/world-models/lightly/README)
+- [awesome-supermimic（精选的 SuperMimic 实现、扩展…）](/guide/world-models/awesome-supermimic/README)

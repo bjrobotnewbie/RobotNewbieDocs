@@ -18,3 +18,4 @@ VLM-FO1 是一个连接高层推理与细粒度感知的桥梁，它在不损害
 - 支持多种细粒度感知任务
 
 该方法为构建兼具高层推理和精细感知能力的 VLM 提供了新范式。
+- [Zooming-without-Zooming（[ICML 2026] ZwZ 模型家族…）](/guide/perception/VLM-FO1/Zooming-without-Zooming/README)

@@ -28,6 +28,7 @@
 - [robotics-toolbox-matlab（MATLAB 机器人工具箱）](/guide/robotics/robotics-toolbox-matlab/README)
 - [kinpy（机器人领域简单运动学计算工具集）](/guide/robotics/kinpy/README)
 - [c4dynamics（用于状态空间建模与算法开发的 Pytho…）](/guide/robotics/c4dynamics/README)
+- [robot-forge（机器人多仓库项目：基于 ROS 2 的实…）](/guide/robotics/robot-forge/README)
 ## 算法与工具库
 
 - [PythonRobotics（机器人学算法库）](/guide/robotics/PythonRobotics/README)

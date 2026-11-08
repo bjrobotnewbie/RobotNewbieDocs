@@ -91,3 +91,5 @@
 - [RC_WheelLeg（关键词：ROBOCON、四足机器人、仿生…）](/guide/robot-forms/ground-mobile-robots/RC_WheelLeg/README)
 
 - [mini_pupper（开源物理人工智能平台，连接 ROS 与 …）](/guide/robot-forms/ground-mobile-robots/mini_pupper/README)
+
+- [Flashduck（闪猫造物 Flashduck —— 一款…）](/guide/robot-forms/ground-mobile-robots/Flashduck/README)

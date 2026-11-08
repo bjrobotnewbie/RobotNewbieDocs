@@ -30,3 +30,5 @@
 - [SO-ARM-102（开源领导者 + 跟随者机器人手臂套件：5…）](/guide/robot-forms/manipulators/SO-ARM-102/README)
 
 - [SO-ARM102（开源 SO-ARM102 机器人臂，是 …）](/guide/robot-forms/manipulators/SO-ARM102/README)
+
+- [Faze4-Robotic-arm（Faze4：开源的六轴 3D 打印机器人…）](/guide/robot-forms/manipulators/Faze4-Robotic-arm/README)

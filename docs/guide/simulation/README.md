@@ -178,3 +178,4 @@
 - [embodied-first-exam（物理世界首个代码代理评估：来自多个基准集…）](/guide/simulation/embodied-first-exam/README)
 - [Multi-UAV-JEV（基于相机观测的无人机追逐任务，使用 Mu…）](/guide/simulation/Multi-UAV-JEV/README)
 - [GS-LiDAR（[ICLR 2025] GS-LiDAR…）](/guide/simulation/GS-LiDAR/README)
+- [Helios（开源植物及其环境的 3D 模拟：功能 -…）](/guide/simulation/Helios/README)
