@@ -32,6 +32,7 @@
 
 - [Awesome-Embodied-Robotics-and-Agent](/guide/embodied-models/Awesome-Embodied-Robotics-and-Agent/README) - 精选研究列表，专注具身机器人及结合 VLM/LLM 的智能体领域
 - [awesome-embodied-vla-va-vln](/guide/embodied-models/awesome-embodied-vla-va-vln/README) - 精选研究综述，聚焦 VLA、VLN 及多模态学习方法
+- [BotsTest](https://botstest.com/) - 具身智能资源目录，按任务查找机器人模型、数据集和评测基准，并查看带来源链接的本体规格。
 
 ## 分类说明
 
